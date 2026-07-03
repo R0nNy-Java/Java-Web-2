@@ -52,18 +52,12 @@ pageEncoding="UTF-8"%>
   <div class="container">
   <h1>Resultado del IMC</h1>
   <div class="resultado">
-  <p><strong>Nombre:</strong> <%=
- request.getAttribute("nombre") %></p>
-  <p><strong>Peso:</strong> <%= request.getAttribute("peso")
- %> kg</p>
-  <p><strong>Altura:</strong> <%=
- request.getAttribute("altura") %> m</p>
-  <p><strong>IMC:</strong> <%= request.getAttribute("imc")
- %></p>
+  <p><strong>Nombre:</strong> <%=request.getAttribute("nombre") %></p>
+  <p><strong>Peso:</strong> <%= request.getAttribute("peso")%> kg</p>
+  <p><strong>Altura:</strong> <%=request.getAttribute("altura") %> m</p>
+  <p><strong>IMC:</strong> <%= request.getAttribute("imc")%></p>
   <p><strong>Categoría:</strong>
-  <span class="categoria <%=
- request.getAttribute("categoria").toString().toLowerCase().replace("
- ", "-") %>">
+  <span class="categoria <%=request.getAttribute("categoria").toString().toLowerCase().replace("", "-") %>">
   <%= request.getAttribute("categoria") %>
   </span>
   </p>

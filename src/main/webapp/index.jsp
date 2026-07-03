@@ -2,10 +2,11 @@
 pageEncoding="UTF-8"%>
 <html>
 <head>
+<%@ include file="header.jsp"%>
  <meta charset="UTF-8">
  <title>Calculadora de IMC</title>
  <style>
- body {
+ body{
  font-family: Arial, sans-serif;
  max-width: 500px;
  margin: 50px auto;
@@ -51,19 +52,17 @@ pageEncoding="UTF-8"%>
  </style>
 </head>
 <body>
+
 <div class="container">
 
 <h1>Calculadora de IMC</h1>
  <form action="calcular" method="post">
  <label for="nombre">Nombre:</label>
- <input type="text" id="nombre" name="nombre"
-placeholder="Ingresa tu nombre" required>
+ <input type="text" id="nombre" name="nombre"placeholder="Ingresa tu nombre" required>
  <label for="peso">Peso (kg):</label>
- <input type="number" id="peso" name="peso" step="0.1"
-placeholder="Ej: 70.5" required>
+ <input type="number" id="peso" name="peso" step="0.1"placeholder="Ej: 70.5" required>
  <label for="altura">Altura (metros):</label>
- <input type="number" id="altura" name="altura" step="0.01"
-placeholder="Ej: 1.75" required>
+ <input type="number" id="altura" name="altura" step="0.01"placeholder="Ej: 1.75" required>
  <button type="submit">Calcular IMC</button>
  </form>
  </div>
